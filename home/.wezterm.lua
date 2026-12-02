@@ -166,6 +166,9 @@ config.mouse_bindings = {
 config.hide_tab_bar_if_only_one_tab = true
 config.tab_bar_at_bottom = true
 
+-- Stop the wheel from sending arrow keys in tmux (alternate screen, mouse off)
+config.alternate_buffer_wheel_scroll_speed = 0
+
 if wezterm.target_triple == "x86_64-pc-windows-msvc" then
   config.default_prog = { "C:/msys64/msys2_shell.cmd", "-defterm", "-here", "-no-start", "-ucrt64", "-use-full-path", "-shell", "fish" }
 end
